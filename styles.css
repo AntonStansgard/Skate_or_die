@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: black;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+}
+
+.logo {
+    font-size: 55px;
+    font-weight: 700;
+    font-family: 'Impact', sans-serif;
+    color: #2156f3;
+}
+
+nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+nav .sale {
+    color: #b7ff63;
+}
+
+.icons .icon {
+    margin-left: 15px;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.divider {
+    border: none;
+    height: 2px;
+    background: #fff;
+    opacity: 0.3;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+}
+
+.hero-box {
+    background: white;
+    color: black;
+    width: 60%;
+    padding: 50px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.shop-btn {
+    margin-top: 20px;
+    padding: 15px 30px;
+    font-size: 22px;
+    background: #b7ff63;
+    border: none;
+    border-radius: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-img {
+    width: 260px;
+    filter: drop-shadow(0 0 10px #111);
+}
+
+/* CATEGORIES */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 40px;
+    gap: 40px;
+    text-align: center;
+}
+
+.category h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.category-box {
+    background: white;
+    color: black;
+    padding: 120px 0;
+    border-radius: 30px;
+    font-size: 24px;
+    font-style: italic;
+}
